@@ -15,6 +15,12 @@ These devices send poll/supervisory messages approximately every hour (4 message
 
 frequency used is -f 319500000
 
+The `protocol` files select the legacy Interlogix decoder for groups 01-04
+and the separate SAW PIR/smoke decoder for groups 05-06. These numbers (100
+and 252) match the local `feat-interlogix-update` decoder build; check
+`rtl_433 -R help` after changing versions. Both decoders can otherwise emit
+different interpretations of the same transmission.
+
 Recordings include:
 
 01-Motion sensor #1 - manual trip by pushing the tamper button
